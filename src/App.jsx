@@ -96,7 +96,7 @@ function App() {
               </h1>
 
               <p className="text-gray-600 max-w-sm mx-auto text-xl md:text-2xl font-cursive leading-relaxed">
-                "Seis meses han pasado desde que tu luz se mudó al cielo, pero tu recuerdo sigue fluyendo en nosotros como una brisa eterna. Te extrañamos y te honramos, Abuela Luisa."
+                "Seis meses han pasado desde que tu luz se mudó al cielo, pero tu recuerdo sigue fluyendo en nosotros como una brisa eterna. Te extrañamos y te honramos, Mamita Lucha."
               </p>
 
               <div className="grid grid-cols-1 gap-5 pt-4">
